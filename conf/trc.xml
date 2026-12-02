@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<trc_db unknown_exp_status="passed_ok">
+  <test name="odhcpd-public-ts" type="package">
+    <objective>odhcpd Test Suite</objective><notes/>
+    <iter result="PASSED"><notes/>
+      <test name="prologue" type="script"><objective>Suite prologue</objective><notes/>
+        <iter result="PASSED"><notes/></iter></test>
+      <test name="serve" type="package"><objective>DHCPv6 serve and robustness</objective><notes/>
+        <iter result="PASSED"><notes/>
+          <test name="serve_live" type="script">
+            <objective>odhcpd serves and stays up on malformed packets</objective><notes/>
+            <iter result="PASSED"><arg name="case_name">valid</arg><notes/></iter>
+            <iter result="PASSED"><arg name="case_name">truncated_opt</arg><notes/></iter>
+            <iter result="PASSED"><arg name="case_name">bad_optlen</arg><notes/></iter>
+            <iter result="PASSED"><arg name="case_name">empty_ia</arg><notes/></iter>
+            <iter result="PASSED"><arg name="case_name">recover</arg><notes/></iter>
+          </test>
+        </iter>
+      </test>
+      <test name="epilogue" type="script"><objective>Suite epilogue</objective><notes/>
+        <iter result="PASSED"><notes/></iter></test>
+    </iter>
+  </test>
+</trc_db>

@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<package version="1.0">
+    <description>odhcpd Security Test Suite</description>
+
+    <!-- @page odhcpd-public-ts odhcpd Security Test Suite
+          @objective Test suite for odhcpd, the DHCPv6 and router-advertisement
+          server as Qualcomm QSDK ships it. It tests the server over a live
+          DHCPv6 exchange.
+
+          @par Test Groups:
+          - @ref odhcpd-public-ts-serve - DHCPv6 serve and robustness
+    -->
+
+    <author mailto="maxim.menshikov@interpretica.io" />
+
+    <session track_conf="silent">
+        <prologue>
+            <script name="prologue">
+                <objective>Build odhcpd and bring up the test link. @md</objective>
+            </script>
+        </prologue>
+        <epilogue>
+            <script name="epilogue">
+                <objective>Finalize test execution. @md</objective>
+            </script>
+        </epilogue>
+        <run>
+            <package name="serve" />
+        </run>
+    </session>
+</package>
